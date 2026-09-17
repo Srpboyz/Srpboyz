@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Srpboyz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="id">srpboyz<span style="color: #c33b2e;">.</span>dev</div>
+      <ul>
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="#projects">Projects</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <section class="hero">
+      <div>
+        <h1>Srpboyz — I build software I actually want to use</h1>
+        <p class="lede">
+          Software developer working across Python, Rust, C++, and TypeScript. Currently building and
+          maintaining Yomu, an open-source manga reader that brings multiple sources into one clean, ad-free experience.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#featured">See Yomu</a>
+          <a class="btn" href="https://github.com/Srpboyz" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="panel-art" aria-hidden="true">
+        <div class="section-head">
+          <h2>Stack</h2>
+          <span class="count mono">5 languages</span>
+        </div>
+        <div class="skills-grid">
+          <div class="skill favorite">
+            <h3>Python</h3>
+            <p>Primary language — desktop apps, tooling, extensions.</p>
+          </div>
+          <div class="skill">
+            <h3>Rust</h3>
+            <p>Reached for when performance or memory safety matters.</p>
+          </div>
+          <div class="skill">
+            <h3>C++</h3>
+            <p>Systems-level and performance-sensitive work.</p>
+          </div>
+          <div class="skill">
+            <h3>TypeScript</h3>
+            <p>HTML/CSS/TS for anything that needs to run in a browser.</p>
+          </div>
+          <div class="skill">
+            <h3>SQL</h3>
+            <p>Schema design and querying for app-side data storage.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured">
+      <div class="section-head">
+        <h2>Featured project</h2>
+        <span class="count mono">01</span>
+      </div>
+      <div class="project">
+        <div class="project-top">
+          <div>
+            <h3>Yomu</h3>
+            <p class="tagline">Read manga from various sites in a single ui without ads</p>
+            <div class="badges">
+              <span class="badge">Python</span>
+              <span class="badge">PyQt6</span>
+              <span class="badge">GPL-3.0</span>
+              <span class="badge">Desktop</span>
+            </div>
+            <ul class="feature-list">
+              <li><strong>Multi-source reading</strong> — pulls from a rotating list of manga sources through an
+                extension system.</li>
+              <li><strong>Offline downloads</strong> — save chapters locally, with automatic cleanup after reading.</li>
+              <li>
+                <strong>Reading modes</strong> — horizontal, left-to-right, right-to-left, and webtoon views
+              </li>
+              <li><strong>Library organization</strong> — categories for keeping an active reading list sorted.</li>
+              <li><strong>Extendable by design</strong> — sources are plug-in extensions, not hardcoded.</li>
+            </ul>
+          </div>
+          <div class="project-aside">
+            <p class="project-note">
+              A way to read manga a single to ui to read from various sites without the pesky ads.
+              A full library manager with an extension architecture so sources or features can be added or
+              removed without touching the core app.
+            </p>
+            <div class="stat-row">
+              <div class="stat">
+                <span class="num mono" id="yomu-stars">—</span><span class="label">stars</span>
+              </div>
+              <div class="stat">
+                <span class="num mono" id="yomu-commits">—</span><span class="label">commits</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="shots">
+          <a href="https://github.com/Srpboyz/Yomu/blob/main/screenshots/Library.png" target="_blank" rel="noopener">
+            <img src="https://raw.githubusercontent.com/Srpboyz/Yomu/main/screenshots/Library.png"
+              alt="Yomu library screen" loading="lazy">
+          </a>
+          <a href="https://github.com/Srpboyz/Yomu/blob/main/screenshots/Reader.png" target="_blank" rel="noopener">
+            <img src="https://raw.githubusercontent.com/Srpboyz/Yomu/main/screenshots/Reader.png" alt="Yomu reader view"
+              loading="lazy">
+          </a>
+          <a href="https://github.com/Srpboyz/Yomu/blob/main/screenshots/Sourcepage.png" target="_blank" rel="noopener">
+            <img src="https://raw.githubusercontent.com/Srpboyz/Yomu/main/screenshots/Sourcepage.png"
+              alt="Yomu source browsing page" loading="lazy">
+          </a>
+        </div>
+
+        <div class="project-links">
+          <a href="https://github.com/Srpboyz/Yomu" target="_blank" rel="noopener">
+            View source
+          </a>
+          <a href="https://github.com/Srpboyz/Yomu/releases" target="_blank" rel="noopener">
+            Releases
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-head">
+        <h2>Everything else</h2>
+        <span class="count mono" id="repo-count">loading…</span>
+      </div>
+      <div class="repo-grid" id="repo-grid">
+        <div class="repo skeleton">
+          <div class="bar w1"></div>
+          <div class="bar w2"></div>
+          <div class="bar w3"></div>
+        </div>
+        <div class="repo skeleton">
+          <div class="bar w1"></div>
+          <div class="bar w2"></div>
+          <div class="bar w3"></div>
+        </div>
+        <div class="repo skeleton">
+          <div class="bar w1"></div>
+          <div class="bar w2"></div>
+          <div class="bar w3"></div>
+        </div>
+        <div class="repo skeleton">
+          <div class="bar w1"></div>
+          <div class="bar w2"></div>
+          <div class="bar w3"></div>
+        </div>
+      </div>
+      <div class="section-footer">
+        <a class="btn" href="https://github.com/Srpboyz?tab=repositories" target="_blank" rel="noopener">
+          All repositories on GitHub ↗
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div class="links">
+        <a href="https://github.com/Srpboyz" target="_blank" rel="noopener">
+          GitHub
+        </a>
+        <a href="https://x.com/__srpboyz__" target="_blank" rel="noopener">
+          Twitter
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
